@@ -1,0 +1,9 @@
+python-telegram-bot[job-queue]==21.6
+groq==0.9.0
+google-generativeai==0.7.2
+ccxt==4.3.90
+yfinance==0.2.43
+pandas-ta==0.3.14
+pandas==2.1.4
+numpy==1.26.4
+python-dotenv==1.0.1
